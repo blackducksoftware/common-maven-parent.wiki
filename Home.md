@@ -1,5 +1,4 @@
 In order to use this parent pom in your project you will need to include the following in your child pom:
-
 ```
   <parent>
     <groupId>com.blackducksoftware.integration</groupId>
@@ -8,3 +7,5 @@ In order to use this parent pom in your project you will need to include the fol
     <relativePath>../common-maven-parent</relativePath>
   </parent>
 ```
+
+(the relative path is optional)
