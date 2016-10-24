@@ -3,7 +3,7 @@ In order to use this parent pom in your project you will need to include the fol
   <parent>
     <groupId>com.blackducksoftware.integration</groupId>
     <artifactId>common-maven-parent</artifactId>
-    <version>1.0.6</version>
+    <version>1.2.0</version>
     <relativePath>../common-maven-parent</relativePath>
   </parent>
 ```
